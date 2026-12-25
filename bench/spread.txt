@@ -1,0 +1,13 @@
+inkworm {'point': [1.89, 80.45, 94.2], 'cer': [1.33, 2.53], 'exact': [76.07, 84.44], 'recall': [92.62, 95.58]}
+indra {'point': [2.11, 84.13, 95.55], 'cer': [1.42, 2.93], 'exact': [80.66, 87.45], 'recall': [94.21, 96.69]}
+ppocr {'point': [1.82, 84.42, 94.92], 'cer': [1.2, 2.56], 'exact': [81.38, 87.72], 'recall': [93.43, 96.26]}
+tesseract {'point': [6.68, 70.96, 88.42], 'cer': [4.74, 9.19], 'exact': [65.51, 76.04], 'recall': [84.7, 91.49]}
+inkworm minus indra characters wrong -0.55 to 0.05
+inkworm minus indra lines perfect -5.77 to -1.75
+inkworm minus indra words found -2.08 to -0.68
+inkworm minus ppocr characters wrong -0.29 to 0.45
+inkworm minus ppocr lines perfect -7.28 to -1.09
+inkworm minus ppocr words found -1.76 to 0.21
+inkworm minus tesseract characters wrong -7.08 to -3.1
+inkworm minus tesseract lines perfect 5.53 to 13.93
+inkworm minus tesseract words found 3.01 to 9.2

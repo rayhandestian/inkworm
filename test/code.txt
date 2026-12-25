@@ -1,0 +1,21 @@
+eeo
+
+rate_limit.py
+
+ 1 import time
+ 2 from collections import deque
+ 3
+ 4 class RateLimiter:
+ 5      """Allow at most `limit` calls every `period seconds."""
+ 6
+ 7      def __init__(self, limit=60, period=1.5):
+ 8          self.calls = deque()
+ 9          self.limit, self.period = limit, period
+10
+11      def wait_time(self):
+12          nOw = time.monotonic()
+13          while self.calls and self.calls[0] < now   self.period:
+14              self.calls.popleft() # forget the old ones
+15          if len(self.calls) < self.limit:
+16              return 0.0
+17          return self.calls[0] + self.period - now

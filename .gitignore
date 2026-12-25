@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.so
+*.pt
+data/
+out/
+env/
+build/
+gecko.log

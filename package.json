@@ -1,0 +1,11 @@
+{
+  "name": "inkworm",
+  "version": "1.0.0",
+  "description": "An OCR engine that fits in a bookmark",
+  "main": "inkworm.js",
+  "files": ["inkworm.js", "bookmark.txt"],
+  "scripts": { "build": "node src/build.js", "test": "node src/test.js" },
+  "devDependencies": { "pngjs": "^7.0.0", "terser": "^5.0.0" },
+  "license": "MIT",
+  "repository": "github:rayhandestian/inkworm"
+}

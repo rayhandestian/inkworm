@@ -1,0 +1,16 @@
+Backup Service
+
+X
+
+The backup could not be completed.
+
+ The file is open in another program, or you do not have
+permission to read it.
+Error Ox80070020 at C:\UsersmariaļDocuments\thesis_final v7.docx
+Session {4F2A-91CC), 1,284 of 1,301 files copied
+
+Retry
+
+Skip
+
+Cancel

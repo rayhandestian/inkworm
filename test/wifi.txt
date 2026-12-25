@@ -1,0 +1,5 @@
+Guest Wi-Fi
+Network  Lighthouse_50
+Password  r4in-0n-7he-r0of!
+Admin page  http://192.168.8.1
+Serial no.  ZX81–0880-6I1L-2026

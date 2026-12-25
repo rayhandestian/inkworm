@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>inkworm-test</title><style>body{margin:0;font:16px Arial}*{box-sizing:border-box}</style>
+<img id=same src=error.png style="position:absolute;left:0;top:0;width:500px">
+<img id=cors src="http://localhost:8803/test/error.png?open" style="position:absolute;left:520px;top:0;width:500px">
+<img id=lock src="http://localhost:8803/test/error.png" style="position:absolute;left:0;top:300px;width:500px">
+<video id=vid src="../site/pictures/code.mp4" muted preload=auto style="position:absolute;left:520px;top:300px;width:500px"></video>
+<div id=bg style="position:absolute;left:0;top:600px;width:500px;height:276px;background:url(error.png) 0 0/cover"></div>
+<svg id=svg style="position:absolute;left:520px;top:600px" width=500 height=120 xmlns="http://www.w3.org/2000/svg"><rect width=500 height=120 fill="#fff3d0"/><text x=20 y=50 font-size=28 font-family="Arial">Vector sign, 24 July</text><text x=20 y=90 font-size=18 font-family="Arial">set in Arial at 18 px</text></svg>
+<canvas id=cv width=500 height=80 style="position:absolute;left:520px;top:740px"></canvas>
+<script>const g=cv.getContext('2d');g.fillStyle='#113';g.fillRect(0,0,500,80);g.fillStyle='#fe8';g.font='26px Georgia';g.fillText('Painted on a canvas',20,48)</script>
